@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171322">
+  <meta name="description" content="可离线探索的 Three.js 体素科隆大教堂黄昏场景">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; font-src data:; media-src data: blob:; worker-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>科隆大教堂 · 体素黄昏圣境</title>
+  <style>/*__INLINE_CSS__*/</style>
+</head>
+<body>
+  <main id="app" aria-label="科隆大教堂三维体素场景">
+    <div id="scene" aria-hidden="true"></div>
+
+    <section class="hero" aria-labelledby="scene-title">
+      <div class="eyebrow"><span class="eyebrow-mark"></span> KÖLNER DOM · VOXEL STUDY</div>
+      <h1 id="scene-title">科隆大教堂<br><span>黄昏圣境</span></h1>
+      <p>按真实尺度重建镂空双塔、国王廊、五廊中殿、双层飞扶壁与环形后殿。</p>
+      <div class="hero-meta">
+        <span><b id="voxel-count">—</b> 方块</span>
+        <span>完全离线</span>
+        <span>实时光影</span>
+      </div>
+    </section>
+
+    <nav class="view-nav" aria-label="建筑视角">
+      <div class="nav-title"><span>建筑巡礼</span><small>ARCHITECTURAL TOUR</small></div>
+      <button type="button" data-view="west" class="active"><span>01</span><b>西立面</b><small>双塔与三重门廊</small></button>
+      <button type="button" data-view="nave"><span>02</span><b>五廊中殿</b><small>双层飞扶壁</small></button>
+      <button type="button" data-view="rose"><span>03</span><b>南耳堂</b><small>三色玫瑰窗</small></button>
+      <button type="button" data-view="apse"><span>04</span><b>环形后殿</b><small>辐射小礼拜堂</small></button>
+      <button type="button" data-view="aerial"><span>05</span><b>云上全景</b><small>悬浮岛与广场</small></button>
+    </nav>
+
+    <section class="controls" aria-label="场景控制">
+      <button type="button" id="tour-toggle" aria-pressed="true"><span class="status-dot"></span> 自动巡礼</button>
+      <button type="button" id="fog-toggle" aria-pressed="true">薄雾</button>
+      <button type="button" id="night-toggle" aria-pressed="false">夜色</button>
+      <button type="button" id="reset-view">复位</button>
+      <button type="button" id="fullscreen-btn" aria-pressed="false">全屏</button>
+    </section>
+
+    <div class="hint"><span class="mouse-icon" aria-hidden="true"></span>拖拽环绕 · 滚轮缩放 · 点击右侧切换视角</div>
+    <div class="compass" aria-hidden="true"><span>N</span><i></i><small>WEST FAÇADE</small></div>
+    <div class="frame-corner frame-tl"></div><div class="frame-corner frame-br"></div>
+
+    <div id="loading" role="status" aria-live="polite">
+      <div class="loader-mark"><i></i><i></i></div>
+      <p>正在砌筑圣殿</p>
+      <small>ASSEMBLING VOXELS</small>
+      <div class="loader-line"><span></span></div>
+    </div>
+
+    <div id="offline-error" hidden role="alert">
+      <strong>场景未能启动</strong>
+      <p>请确认浏览器已开启硬件加速并支持 WebGL 2，然后重新打开此文件。</p>
+    </div>
+  </main>
+  <script>/*__INLINE_JS__*/</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "voxel-cologne-cathedral",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node standalone/build-standalone.mjs",
+    "validate": "node standalone/validate-standalone.mjs",
+    "check": "npm run build && npm run validate"
+  },
+  "dependencies": {
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3",
+    "postcss": "8.5.26"
+  }
+}
