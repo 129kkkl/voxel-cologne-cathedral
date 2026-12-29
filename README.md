@@ -1,8 +1,8 @@
 # 科隆大教堂 · 体素黄昏圣境
 
-Three.js 单文件离线场景源码。最终交付文件生成到上级目录：
+[在线体验优化版](https://129kkkl.github.io/offline-interactive-works/科隆大教堂_体素黄昏_优化版.html)
 
-`E:\\Aclaw文件\\科隆大教堂_体素黄昏_离线版.html`
+本仓库提供 Three.js 单文件离线场景的源码。安装 Node.js 22.13.0 或更高版本，在项目根目录运行以下命令。构建和校验的目标文件位于上一级目录 `../科隆大教堂_体素黄昏_离线版.html`。
 
 ```powershell
 npm install
